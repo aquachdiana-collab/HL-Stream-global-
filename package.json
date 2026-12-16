@@ -1,0 +1,15 @@
+{
+  "name": "hl-stream",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.6.5",
+  "scripts": {
+    "dev": "pnpm --filter @hl-stream/web dev",
+    "build": "pnpm --filter @hl-stream/web build",
+    "lint": "pnpm --filter @hl-stream/web lint",
+    "typecheck": "pnpm --filter @hl-stream/web typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}
